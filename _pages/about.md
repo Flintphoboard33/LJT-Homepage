@@ -9,23 +9,24 @@ redirect_from:
 
 # Junteng Liu
 
-I am a first-year PhD candidate at the HKUST NLP Group, advised by Professor Junxian He. My research focuses on natural language processing and machine learning. My research interests include LLM reasoning and reinforcement learning, hallucination in vision-language models, and LLM truthfulness and interpretability.
+I am a first-year PhD candidate at the HKUST NLP Group, led by Professor Junxian He, who is also my PhD supervisor. My research focuses on natural language processing and machine learning. My research interests include LLM reasoning and reinforcement learning, hallucination in vision-language models, and LLM truthfulness and interpretability.
 
 ## Academic Background
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (HKUST), 2024–Present
   - HKUST NLP Group
   - Supervisor: Professor Junxian He
+  - Professor He previously advised me during my undergraduate studies at Shanghai Jiao Tong University.
 - **B.Eng.**, Shanghai Jiao Tong University (SJTU), 2020–2024
   - Graduated in June 2024
 - **Zhiyuan Honor Scholarship**, Shanghai Jiao Tong University
 
 ## Research Experience
 
-- **Research Intern**, MINIMAX, February 2025–Present
-- **Research Intern**, Tencent WXG, June 2024–September 2024
+- **Research Intern**, MINIMAX (AI/technology company), February 2025–Present
+- **Research Intern**, Tencent WXG (Division of Tencent), June 2024–September 2024
   - Advisor: Zifei Shan
-- **Research Intern**, Shanghai AI Lab, June 2023–December 2023
+- **Research Intern**, Shanghai AI Lab (AI research laboratory), June 2023–December 2023
   - Advisor: Prof. Yu Cheng
 
 ## Skills and Research Interests
@@ -56,23 +57,23 @@ I am a first-year PhD candidate at the HKUST NLP Group, advised by Professor Jun
 
 3. **On the Universal Truthfulness Hyperplane Inside LLMs**
    - First author: Junteng Liu
-   - Published at EMNLP 2024
+   - Published at EMNLP 2024 (Conference on Empirical Methods in Natural Language Processing)
    - Co-authors: Shiqi Chen, Yu Cheng, Junxian He
    - GitHub code repository: Universal_Truthfulness_Hyperplane
 
 4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**
    - Authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He
-   - Published at ICML 2024
+   - Published at ICML 2024 (International Conference on Machine Learning)
 
 ### 2023
 
 5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models**
    - Authors: Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He
-   - Published at NeurIPS 2023
+   - Published at NeurIPS 2023 (Neural Information Processing Systems)
 
 6. **Composing Parameter-Efficient Modules with Arithmetic Operations**
    - Authors: Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He
-   - Published at NeurIPS 2023
+   - Published at NeurIPS 2023 (Neural Information Processing Systems)
 
 ## Contact
 
